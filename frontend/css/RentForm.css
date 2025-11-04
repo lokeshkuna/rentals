@@ -1,0 +1,255 @@
+/* RentForm.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Poppins:wght@600&display=swap');
+
+:root {
+    --primary-color: #006699; /* Primary Blue */
+    --secondary-color: #00BFFF; /* Bright Sky Blue */
+    --accent-color: #FF6B6B; /* Coral for accents */
+    --background-color: #F5F7FA; /* Light Gray Background */
+    --text-color: #333333; /* Dark Gray for Text */
+    --input-background: #FFFFFF; /* White for Inputs */
+    --input-border: #CCCCCC; /* Light Gray for Borders */
+    --error-color: #FF4757; /* Red for Errors */
+    --success-color: #2ED573; /* Green for Success */
+    --button-hover: #005BB5; /* Darker Blue for Button Hover */
+    --button-active: #003D66; /* Dark Blue for Button Active */
+    --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --font-family-primary: 'Roboto', sans-serif;
+    --font-family-secondary: 'Poppins', sans-serif;
+}
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family-primary);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Container for the form */
+.rent-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, var(--background-color), #E6F2FF);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Form Wrapper */
+.rent-form-wrapper {
+    background: var(--input-background);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: var(--box-shadow);
+    width: 100%;
+    max-width: 600px;
+    animation: slideInUp 0.8s ease-in-out;
+    border: 1px solid var(--input-border);
+    backdrop-filter: blur(10px);
+}
+
+/* Form Heading */
+.rent-form-heading {
+    text-align: center;
+    font-family: var(--font-family-secondary);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--primary-color);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-color);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Form Inputs */
+input[type="text"],
+input[type="number"],
+input[type="datetime-local"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--input-border);
+    border-radius: 8px;
+    background-color: var(--input-background);
+    color: var(--text-color);
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* Custom dropdown arrow */
+select {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23006699'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 16px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="datetime-local"]:focus,
+select:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 191, 255, 0.3);
+}
+
+/* File Input */
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid var(--input-border);
+    border-radius: 8px;
+    background-color: var(--input-background);
+    color: var(--text-color);
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="file"]:focus {
+    border-color: var(--secondary-color);
+    outline: none;
+    box-shadow: 0 0 8px rgba(0, 191, 255, 0.3);
+}
+
+/* Submit Button */
+button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 30px;
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    font-family: var(--font-family-secondary);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: var(--box-shadow);
+    animation: pulse 2s infinite;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--button-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+button[type="submit"]:active {
+    background-color: var(--button-active);
+    transform: translateY(0);
+    box-shadow: var(--box-shadow);
+}
+
+/* Message Display */
+.message {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1rem;
+    padding: 10px;
+    border-radius: 8px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.error-message {
+    background: rgba(255, 71, 87, 0.1);
+    color: var(--error-color);
+    border: 1px solid var(--error-color);
+}
+
+.success-message {
+    background: rgba(46, 213, 115, 0.1);
+    color: var(--success-color);
+    border: 1px solid var(--success-color);
+}
+
+/* Dropdown Options Styling */
+select option {
+    background-color: var(--input-background);
+    color: var(--text-color);
+    padding: 10px;
+}
+
+/* Hover effect for dropdown options */
+select option:hover {
+    background-color: var(--secondary-color);
+    color: #FFFFFF;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .rent-form-wrapper {
+        padding: 20px;
+    }
+
+    .rent-form-heading {
+        font-size: 2rem;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="datetime-local"],
+    select,
+    input[type="file"] {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    button[type="submit"] {
+        padding: 12px;
+        font-size: 1rem;
+    }
+}

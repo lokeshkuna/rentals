@@ -1,0 +1,97 @@
+.input-wrapper {
+    width: 50%;
+    border-radius: 10px; /* Rounded corners */
+    height: 2.5rem; /* Fixed height */
+    padding: 0 15px; /* Padding inside the wrapper */
+    /* Subtle shadow */
+    display: flex;
+    align-items: center; /* Center items vertically */
+    border: 1px solid #ddd; /* Light border for better definition */
+}
+
+input {
+    background-color: transparent; /* Transparent background */
+    border: none; /* No border */
+    height: 100%; /* Full height */
+    font-size: 1.25rem; /* Larger font size */
+    width: 100%; /* Full width */
+    margin-left: 5px; /* Space between icon and text */
+    color: #333; /* Dark text color */
+}
+
+input:focus {
+    outline: none; /* Remove default focus outline */
+}
+
+#search-icon {
+    color: royalblue; /* Icon color */
+    font-size: 1.5rem; /* Larger icon size */
+    display: flex;
+    align-items: center; /* Center icon vertically */
+}
+
+.input-wrapper:hover {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2); /* Darker shadow on hover */
+    border-color: royalblue; /* Border color change on hover */
+}
+
+.input-wrapper input::placeholder {
+    color: #aaa; /* Light gray placeholder text */
+}
+
+.search-bar-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  
+  .search-input:focus {
+    border-color: #007bff;
+  }
+  
+  .search-loading {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+  }
+  
+  .suggestions-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+  }
+  
+  .suggestions-list li {
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .suggestions-list li:hover {
+    background-color: #f0f0f0;
+  }
+  
